@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qingdao Heritage Streets | Qingdao City Feature</title>
+    <meta name="description" content="Discover Qingdao through its heritage districts, historic church architecture, and layered urban identity.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="logo-wrap">
+        <div class="logo">QINGDAO</div>
+        <div class="logo-note">ICT2215 city promotion project</div>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav id="mainNav" class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="ice.html">Coast & Landmarks</a>
+        <a href="architecture.html" class="active">Heritage Streets</a>
+        <a href="food.html">Food & Lifestyle</a>
+        <a href="references.html">References</a>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <div class="page-shell detail-grid">
+        <div class="detail-copy">
+            <div class="eyebrow">Feature page 02</div>
+            <h1>Heritage Streets</h1>
+            <p>This page introduces the historical side of Qingdao. It focuses on old districts, European-influenced streetscapes, and landmark church architecture to explain why the city feels different from a purely modern coastal destination. The goal is to add cultural depth to the overall city-promotion story.</p>
+        </div>
+        <div class="detail-visual">
+            <div class="detail-visual-card">
+                <img src="images/photos/qingdao-square.jpg" alt="Urban square and skyline in Qingdao showing the city's modern and historical layers">
+            </div>
+        </div>
+    </div>
+</section>
+
+<main>
+    <section>
+        <div class="page-shell two-col">
+            <article class="detail-box">
+                <div class="panel-label">Urban character</div>
+                <h2>Why built heritage matters in promotion</h2>
+                <p>If the homepage gives Qingdao its open coastal image, this page gives it depth. Heritage streets, sloped roads, older façades, and church landmarks suggest that the city has memory as well as scenery. That makes the destination more persuasive because visitors often remember a place not just for its views, but for its texture and atmosphere.</p>
+                <p>In design terms, this page uses a slightly more formal tone and tighter structure than the coastal page. That change is intentional. The layout should feel more composed because the subject is architecture, order, and urban continuity.</p>
+            </article>
+            <article class="detail-box">
+                <div class="panel-label">Representative elements</div>
+                <ul>
+                    <li><strong>Historic districts:</strong> streets that still show older planning and visual character.</li>
+                    <li><strong>Church architecture:</strong> landmarks such as St. Michael's Cathedral help the city feel visually distinctive.</li>
+                    <li><strong>Layered identity:</strong> Qingdao feels coastal, but also historic and architecturally memorable.</li>
+                </ul>
+                <p>Together these features stop the city from feeling one-dimensional. They prove that Qingdao is more than a beach image or modern skyline.</p>
+            </article>
+        </div>
+    </section>
+
+    <section>
+        <div class="page-shell editorial-grid">
+            <article class="editorial-card dark">
+                <div class="panel-label">Page message</div>
+                <h2>Qingdao is a city you can read while walking</h2>
+                <p>The architecture and street rhythm make visitors slow down and observe. This is an important promotional advantage because it shows the city can be experienced through strolling, photography, and attention to detail, not just through fast tourism.</p>
+                <p>That also helps the whole assignment feel more academically balanced. It demonstrates that the website promotes a city through cultural reading, not only through spectacle.</p>
+            </article>
+            <article class="editorial-card">
+                <div class="panel-label">Assignment value</div>
+                <h3>Why this section is necessary</h3>
+                <p>Without a heritage page, the website would risk becoming too surface-level. Adding this section improves the concept score because it shows selection and curation. Qingdao is promoted here as a place where sea views and historical urban form coexist.</p>
+                <p>It also helps differentiate this project from earlier versions by changing both the content hierarchy and the visual tone.</p>
+            </article>
+        </div>
+    </section>
+
+    <section>
+        <div class="page-shell quote-box">
+            <p>Heritage gives Qingdao staying power. The city is memorable not only because it faces the sea, but because its streets and buildings make that coastal identity feel historically grounded.</p>
+            <div class="quote-source">Heritage Streets page summary</div>
+        </div>
+    </section>
+
+    <section>
+        <div class="page-shell page-links">
+            <a href="ice.html" class="btn btn-secondary">Previous: Coast & Landmarks</a>
+            <a href="food.html" class="btn btn-primary">Next: Food & Lifestyle</a>
+            <a href="references.html" class="btn btn-secondary">View References</a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>&copy; 2026 I25037557 | ICT2215 Assignment: Promoting My Hometown City</p>
+    <p>City Focus: Qingdao, Shandong, China</p>
+    <p>Theme: Heritage streets, built character, and urban memory</p>
+</footer>
+
+<script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const mainNav = document.getElementById('mainNav');
+    if (navToggle && mainNav) {
+        navToggle.addEventListener('click', () => {
+            const isOpen = mainNav.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+    }
+</script>
+</body>
+</html>

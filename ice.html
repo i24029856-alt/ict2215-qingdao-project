@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qingdao Coast & Landmarks | Qingdao City Feature</title>
+    <meta name="description" content="Explore how Qingdao's sea-facing setting, public landmarks, and coastal openness shape the city's tourism image.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="logo-wrap">
+        <div class="logo">QINGDAO</div>
+        <div class="logo-note">ICT2215 city promotion project</div>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav id="mainNav" class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="ice.html" class="active">Coast & Landmarks</a>
+        <a href="architecture.html">Heritage Streets</a>
+        <a href="food.html">Food & Lifestyle</a>
+        <a href="references.html">References</a>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <div class="page-shell detail-grid">
+        <div class="detail-copy">
+            <div class="eyebrow">Feature page 01</div>
+            <h1>Coast & Landmarks</h1>
+            <p>This page promotes Qingdao through first impressions: the harbour horizon, sea air, open public space, and landmark views that make the city immediately recognizable. It is designed as the “entry mood” of the project, showing why Qingdao feels lighter and more relaxed than many inland destinations.</p>
+        </div>
+        <div class="detail-visual">
+            <div class="detail-visual-card">
+                <img src="images/photos/qingdao-hero.jpg" alt="Qingdao harbour skyline and coastline viewed from above">
+            </div>
+        </div>
+    </div>
+</section>
+
+<main>
+    <section>
+        <div class="page-shell two-col">
+            <article class="detail-box">
+                <div class="panel-label">Why it matters</div>
+                <h2>The sea gives Qingdao its visual identity</h2>
+                <p>Many city-promotion websites rely on architecture or nightlife alone. Qingdao has an additional strength: the sea is part of the city image itself. The coastline opens the skyline, changes the mood of public space, and makes ordinary walking routes feel scenic. That helps the city feel attractive even before a visitor enters a specific attraction.</p>
+                <p>For an assignment built around promotion, this matters because a clear visual identity makes the website more memorable. The harbour, waterfront, and long coastal edge provide a stronger first-page concept than a generic urban introduction.</p>
+            </article>
+            <article class="detail-box">
+                <div class="panel-label">Key impressions</div>
+                <ul>
+                    <li><strong>Open horizon:</strong> the sea makes the city feel spacious and breathable.</li>
+                    <li><strong>Recognizable landmarks:</strong> waterfront viewpoints and civic spaces strengthen the tourism image.</li>
+                    <li><strong>Walkable appeal:</strong> visitors can enjoy Qingdao through movement, views, and atmosphere, not only ticketed sites.</li>
+                </ul>
+                <p>This combination is useful in city promotion because it speaks to both short-stay tourists and slower cultural visitors.</p>
+            </article>
+        </div>
+    </section>
+
+    <section>
+        <div class="page-shell editorial-grid">
+            <article class="editorial-card">
+                <div class="panel-label">Landmark value</div>
+                <h2>More than scenery</h2>
+                <p>Landmarks in Qingdao do more than provide photographs. They help connect the city's sea setting with its public life. Squares, piers, and open-edge views communicate a relaxed civic character. That is why this page does not treat landmarks as isolated tourist spots; instead, they are presented as part of the city atmosphere.</p>
+                <p>Promotional writing becomes stronger when it explains what a place feels like. In Qingdao's case, the answer is simple: lighter, calmer, and more open.</p>
+            </article>
+            <article class="editorial-card dark">
+                <div class="panel-label">Design rationale</div>
+                <h3>Why this page looks different</h3>
+                <p>Compared with the previous city assignments, this page uses more open space, fewer dense text blocks, and a broader image-led layout. That visual decision reflects the sea theme itself. The page should feel airy and expansive rather than compact and heavy.</p>
+            </article>
+        </div>
+    </section>
+
+    <section>
+        <div class="page-shell quote-box">
+            <p>Qingdao's coastline is not a background detail. It is the reason the city feels visually relaxed, publicly inviting, and easy to remember. That makes it one of the strongest promotional assets in this whole website.</p>
+            <div class="quote-source">Coast & Landmarks page summary</div>
+        </div>
+    </section>
+
+    <section>
+        <div class="page-shell page-links">
+            <a href="index.html" class="btn btn-secondary">Back to Home</a>
+            <a href="architecture.html" class="btn btn-primary">Next: Heritage Streets</a>
+            <a href="references.html" class="btn btn-secondary">View References</a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>&copy; 2026 I25037557 | ICT2215 Assignment: Promoting My Hometown City</p>
+    <p>City Focus: Qingdao, Shandong, China</p>
+    <p>Theme: Coastline, landmarks, and first impressions</p>
+</footer>
+
+<script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const mainNav = document.getElementById('mainNav');
+    if (navToggle && mainNav) {
+        navToggle.addEventListener('click', () => {
+            const isOpen = mainNav.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+    }
+</script>
+</body>
+</html>

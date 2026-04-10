@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qingdao Food & Lifestyle | Qingdao City Feature</title>
+    <meta name="description" content="See how seafood, beer culture, and relaxed everyday rhythm make Qingdao feel social, livable, and welcoming.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="logo-wrap">
+        <div class="logo">QINGDAO</div>
+        <div class="logo-note">ICT2215 city promotion project</div>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav id="mainNav" class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="ice.html">Coast & Landmarks</a>
+        <a href="architecture.html">Heritage Streets</a>
+        <a href="food.html" class="active">Food & Lifestyle</a>
+        <a href="references.html">References</a>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <div class="page-shell detail-grid">
+        <div class="detail-copy">
+            <div class="eyebrow">Feature page 03</div>
+            <h1>Food & Lifestyle</h1>
+            <p>This page completes the project by showing Qingdao as a city people can enjoy beyond landmarks. Seafood, beer culture, evening social life, and a slower coastal rhythm help the city feel livable, welcoming, and easy to imagine from a visitor's perspective.</p>
+        </div>
+        <div class="detail-visual">
+            <div class="detail-visual-card">
+                <img src="images/photos/qingdao-square.jpg" alt="Public urban space in Qingdao suggesting a lively and relaxed city lifestyle">
+            </div>
+        </div>
+    </div>
+</section>
+
+<main>
+    <section>
+        <div class="page-shell two-col">
+            <article class="detail-box">
+                <div class="panel-label">Everyday appeal</div>
+                <h2>Why lifestyle promotion matters</h2>
+                <p>A city-promotion website becomes stronger when it moves beyond “things to see” and explains “how it feels to be there”. Qingdao's food and social atmosphere do exactly that. Seafood dining, beer culture, and open-air evening routines add a layer of familiarity that helps visitors imagine themselves inside the city rather than only observing it.</p>
+                <p>This is also what makes Qingdao feel balanced. The coastline creates the first attraction, heritage adds depth, and lifestyle makes the city emotionally approachable.</p>
+            </article>
+            <article class="detail-box">
+                <div class="panel-label">Signature themes</div>
+                <ul>
+                    <li><strong>Seafood culture:</strong> freshness and proximity to the coast shape the local food image.</li>
+                    <li><strong>Beer identity:</strong> Qingdao is widely associated with beer culture, giving the city a social and recognizable personality.</li>
+                    <li><strong>Relaxed rhythm:</strong> promenades, public squares, and evening dining make the city feel easy to enjoy.</li>
+                </ul>
+                <p>For tourism communication, these are important because they turn a city brand into a lived experience.</p>
+            </article>
+        </div>
+    </section>
+
+    <section>
+        <div class="page-shell editorial-grid">
+            <article class="editorial-card">
+                <div class="panel-label">Promotional effect</div>
+                <h2>From destination to mood</h2>
+                <p>Food and lifestyle pages are useful because they lower the distance between the audience and the city. A skyline can be admired, but meals, conversations, and evening walks can be imagined personally. That emotional closeness improves the persuasiveness of the website.</p>
+                <p>Within this assignment, the page also shows content variety. It prevents the project from feeling visually repetitive and gives the website a more human finish.</p>
+            </article>
+            <article class="editorial-card dark">
+                <div class="panel-label">Design rationale</div>
+                <h3>A warmer finish to the project</h3>
+                <p>The final page keeps the same visual system but leans slightly warmer in wording and tone. After the openness of the coast page and the structure of the heritage page, this section should feel social and relaxed. That progression creates a stronger overall narrative across the website.</p>
+            </article>
+        </div>
+    </section>
+
+    <section>
+        <div class="page-shell quote-box">
+            <p>Qingdao feels memorable because it is not only scenic. It is also casual, social, and easy to live in for a while. That everyday comfort is one of the city's best promotional strengths.</p>
+            <div class="quote-source">Food & Lifestyle page summary</div>
+        </div>
+    </section>
+
+    <section>
+        <div class="page-shell page-links">
+            <a href="architecture.html" class="btn btn-secondary">Previous: Heritage Streets</a>
+            <a href="index.html" class="btn btn-primary">Back to Home</a>
+            <a href="references.html" class="btn btn-secondary">View References</a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>&copy; 2026 I25037557 | ICT2215 Assignment: Promoting My Hometown City</p>
+    <p>City Focus: Qingdao, Shandong, China</p>
+    <p>Theme: Food culture, lifestyle, and relaxed urban rhythm</p>
+</footer>
+
+<script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const mainNav = document.getElementById('mainNav');
+    if (navToggle && mainNav) {
+        navToggle.addEventListener('click', () => {
+            const isOpen = mainNav.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+    }
+</script>
+</body>
+</html>

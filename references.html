@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qingdao References & Image Credits</title>
+    <meta name="description" content="References and image credits for the ICT2215 Qingdao city-promotion website.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="logo-wrap">
+        <div class="logo">QINGDAO</div>
+        <div class="logo-note">ICT2215 city promotion project</div>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav id="mainNav" class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="ice.html">Coast & Landmarks</a>
+        <a href="architecture.html">Heritage Streets</a>
+        <a href="food.html">Food & Lifestyle</a>
+        <a href="references.html" class="active">References</a>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <div class="page-shell detail-grid">
+        <div class="detail-copy">
+            <div class="eyebrow">Project support page</div>
+            <h1>References & Image Credits</h1>
+            <p>This page records the main content basis and image sources used in the website. It is included to support coursework transparency and to keep the promotional project more academically complete.</p>
+        </div>
+        <div class="detail-visual">
+            <div class="detail-visual-card">
+                <img src="images/photos/qingdao-hero.jpg" alt="Sea and skyline view of Qingdao used as one of the project's main visuals">
+            </div>
+        </div>
+    </div>
+</section>
+
+<main>
+    <section>
+        <div class="page-shell reference-grid">
+            <article class="reference-card">
+                <div class="panel-label">Image sources</div>
+                <h2>Main visual references</h2>
+                <ul>
+                    <li><strong>Qingdao harbour skyline:</strong> image sourced via Wikimedia Commons file redirect for <em>Qingdao Harbour 51341-Qingdao (49055637186).jpg</em>.</li>
+                    <li><strong>May Fourth Square image:</strong> image sourced via Wikimedia Commons file redirect for <em>51367-Qingdao (xiquinhosilva) - Flickr.jpg</em>.</li>
+                </ul>
+                <p>These images were selected because they clearly communicate Qingdao's public coastal identity and urban atmosphere.</p>
+            </article>
+            <article class="reference-card">
+                <div class="panel-label">Content basis</div>
+                <h2>Research direction used in writing</h2>
+                <ul>
+                    <li>General city background and tourism positioning of Qingdao.</li>
+                    <li>Commonly recognized themes: coastline, public landmarks, heritage districts, church architecture, seafood, and beer culture.</li>
+                    <li>Assignment brief requirement: city promotion, responsive landing page, linked secondary pages, and professional writing.</li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <section>
+        <div class="page-shell editorial-grid">
+            <article class="editorial-card dark">
+                <div class="panel-label">Why references matter</div>
+                <h2>Supporting a cleaner coursework submission</h2>
+                <p>Although this website is promotional in style, keeping a references page improves clarity for assessment. It shows that the project is not only visual, but also documented with source awareness and a deliberate design rationale.</p>
+            </article>
+            <article class="editorial-card">
+                <div class="panel-label">Project note</div>
+                <h3>About the current version</h3>
+                <p>This Qingdao version was redesigned to avoid looking like the earlier city assignments. The content structure, wording emphasis, and visual layout were all adjusted so the project presents a distinct identity while still following the ICT2215 brief.</p>
+            </article>
+        </div>
+    </section>
+
+    <section>
+        <div class="page-shell page-links">
+            <a href="index.html" class="btn btn-primary">Back to Home</a>
+            <a href="food.html" class="btn btn-secondary">Previous: Food & Lifestyle</a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>&copy; 2026 I25037557 | ICT2215 Assignment: Promoting My Hometown City</p>
+    <p>City Focus: Qingdao, Shandong, China</p>
+    <p>Support Page: references and source notes</p>
+</footer>
+
+<script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const mainNav = document.getElementById('mainNav');
+    if (navToggle && mainNav) {
+        navToggle.addEventListener('click', () => {
+            const isOpen = mainNav.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2740"/>
+      <stop offset="60%" stop-color="#1f6fb2"/>
+      <stop offset="100%" stop-color="#18a4a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1220" cy="180" r="110" fill="#d8b06f" opacity="0.92"/>
+  <path d="M0 650 C180 610, 300 680, 500 640 S910 710, 1200 650 S1450 690, 1600 640 L1600 900 L0 900 Z" fill="#f5f8fc" opacity="0.95"/>
+  <rect x="0" y="0" width="1600" height="900" fill="rgba(255,255,255,0.03)"/>
+  <text x="100" y="190" font-family="Georgia, serif" font-size="120" fill="#ffffff">Qingdao</text>
+  <text x="104" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="34" letter-spacing="5" fill="#dceeff">SEA LIGHT, HERITAGE STREETS, AND COASTAL LIFE</text>
+  <text x="100" y="410" font-family="Segoe UI, Arial, sans-serif" font-size="48" fill="#ffffff">A city shaped by the sea,</text>
+  <text x="100" y="474" font-family="Segoe UI, Arial, sans-serif" font-size="48" fill="#ffffff">historic urban texture, and</text>
+  <text x="100" y="538" font-family="Segoe UI, Arial, sans-serif" font-size="48" fill="#ffffff">a relaxed social rhythm.</text>
+  <text x="100" y="790" font-family="Segoe UI, Arial, sans-serif" font-size="36" fill="#17324d">ICT2215 promotional poster concept</text>
+</svg>

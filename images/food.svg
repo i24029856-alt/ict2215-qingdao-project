@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#35242b"/>
+      <stop offset="100%" stop-color="#8d4f45"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <ellipse cx="610" cy="470" rx="280" ry="120" fill="#f5ece0"/>
+  <ellipse cx="610" cy="470" rx="230" ry="82" fill="#fdf7ef"/>
+  <g fill="#b4553d">
+    <rect x="470" y="430" width="60" height="26" rx="13"/>
+    <rect x="540" y="455" width="70" height="28" rx="14"/>
+    <rect x="625" y="425" width="74" height="28" rx="14"/>
+    <rect x="710" y="455" width="62" height="26" rx="13"/>
+  </g>
+  <g fill="#e7c77e">
+    <circle cx="480" cy="500" r="18"/><circle cx="540" cy="515" r="16"/><circle cx="610" cy="505" r="18"/><circle cx="685" cy="515" r="16"/><circle cx="750" cy="500" r="18"/>
+  </g>
+  <g stroke="#f4f0e6" stroke-width="8" stroke-linecap="round">
+    <line x1="390" y1="330" x2="610" y2="370"/>
+    <line x1="385" y1="345" x2="605" y2="385"/>
+  </g>
+  <text x="80" y="730" font-family="Georgia, serif" font-size="58" fill="#fff4e8">Food &amp; Local Life</text>
+</svg>
