@@ -1,23 +1,28 @@
 # Deployment & Analytics Notes
 
 ## Current status
-This Qingdao version has been prepared locally first.
+The Qingdao version is now published online through GitHub Pages.
 
-At the user's request, GitHub publishing and link updates have **not** been done yet.
+## Live website
+- Live URL: https://i24029856-alt.github.io/ict2215-qingdao-project/
+- Repository: https://github.com/i24029856-alt/ict2215-qingdao-project
+- Hosting platform: GitHub Pages
 
-## Planned hosting step
-When ready, the website can be published to GitHub Pages or another hosting platform.
+## GitHub Pages setup
+The site is currently published from:
+- branch: `main`
+- folder: `/` (root)
 
-## Google Analytics preparation
-To connect GA4 later, you need a Measurement ID in this format:
-- `G-XXXXXXXXXX`
+## Google Analytics status
+GA4 has now been connected.
 
-After obtaining the Measurement ID, insert the GA tracking code into the `<head>` section of all HTML pages:
-- `index.html`
-- `ice.html`
-- `architecture.html`
-- `food.html`
-- `references.html`
+- Measurement ID: `G-ZW72MC1Y67`
+- Connected pages:
+  - `index.html`
+  - `ice.html`
+  - `architecture.html`
+  - `food.html`
+  - `references.html`
 
 ## Files already suitable for hosting
 - static HTML pages
@@ -27,8 +32,8 @@ After obtaining the Measurement ID, insert the GA tracking code into the `<head>
 
 ## Checklist
 - [x] Local Qingdao version polished
-- [ ] Website hosted online
-- [ ] Online link added
+- [x] Website hosted online
+- [x] Online link added
 - [ ] Google Analytics connected
 - [ ] External report populated with real data
 - [ ] Internal usability report populated with real responses

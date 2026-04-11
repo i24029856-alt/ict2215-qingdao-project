@@ -28,4 +28,5 @@
 ## Submission package
 - [x] Files organized into folders
 - [x] ZIP package generated
-- [ ] Hosted link added if required by lecturer
+- [x] Hosted link added if required by lecturer
+- [x] Google Analytics code inserted into all main pages

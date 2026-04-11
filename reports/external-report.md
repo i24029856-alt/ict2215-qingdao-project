@@ -4,11 +4,12 @@
 This report will analyse the performance of the live hosted Qingdao website using Google Analytics data.
 
 ## Hosted Website
-- GitHub Pages URL: to be added after optional deployment
-- Hosting status: currently prepared locally
+- GitHub Pages URL: https://i24029856-alt.github.io/ict2215-qingdao-project/
+- Repository: https://github.com/i24029856-alt/ict2215-qingdao-project
+- Hosting status: published online
 
 ## Platform
-- Hosting: GitHub Pages or equivalent static hosting
+- Hosting: GitHub Pages
 - Analytics platform: Google Analytics 4 (GA4)
 
 ## Metrics to collect after hosting
@@ -44,4 +45,4 @@ When data is available, this report should explain:
 - how effective the landing page was in guiding visitors deeper into the site
 
 ## Current conclusion
-The website structure is already suitable for analytics-based review because each page serves a distinct theme. Once hosted and connected to GA4, the project can support a clearer external report with screenshots and traffic analysis.
+The website is now live and ready for analytics connection. Once GA4 is added and traffic is collected, this report can be expanded with screenshots, numbers, and short analysis of user behaviour.
